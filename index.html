@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FreshMart</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>FreshMart</h1>
+
+    <nav>
+        <a href="index.html" class="active">Home</a>
+        <a href="cart.html">Cart</a>
+        <a href="checkout.html">Checkout</a>
+       
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Fresh Groceries Delivered</h2>
+</section>
+
+<section class="search-box">
+    <input type="text" id="searchInput" placeholder="Search product">
+    <button onclick="startSearch()">Search</button>
+</section>
+
+<div id="loader"></div>
+
+<section class="products" id="productList"></section>
+
+<script src="js/script.js"></script>
+</body>
+</html>
